@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Food - FoodSaver</title>
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="FoodSaver Logo">
+                <span>FoodSaver</span>
+            </a>
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="donate.html">Donate Food</a>
+                <a href="find-food.html" class="active">Find Food</a>
+                <a href="volunteer.html">Volunteer</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-banner banner-find">
+        <h1>Available Food Listings</h1>
+        <p>Surplus food listings currently available for pickup by NGOs, volunteers, and community centers.</p>
+    </div>
+
+    <main class="section">
+        <div class="container">
+            <div id="pageMessage" class="form-message"></div>
+
+            <div class="filter-bar">
+                <input type="text" id="searchInput" placeholder="Search food, donor, area or pincode">
+
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="cooked">Cooked Food</option>
+                    <option value="packaged">Packaged Food</option>
+                    <option value="bakery">Bakery Items</option>
+                    <option value="fruits-vegetables">Raw Fruits &amp; Vegetables</option>
+                </select>
+
+                <select id="statusFilter">
+                    <option value="all" selected>All Statuses</option>
+                    <option value="Available">Available</option>
+                    <option value="Requested">Requested</option>
+                    <option value="Collected">Collected</option>
+                    <option value="Expired">Expired</option>
+                </select>
+            </div>
+
+            <p id="listingCount" class="listing-count"></p>
+
+            <div class="cards-container" id="foodList"></div>
+        </div>
+    </main>
+
+    <dialog id="pickupModal">
+        <form id="pickupForm">
+            <h3>Request Food Pickup</h3>
+            <p id="pickupFoodTitle" class="modal-subtitle"></p>
+
+            <div class="form-group">
+                <label for="volunteerName">Your Name / NGO Name:</label>
+                <input type="text" id="volunteerName" name="volunteerName" placeholder="Enter your name or organization" required minlength="2" maxlength="30">
+            </div>
+
+            <div class="form-group">
+                <label for="volunteerPhone">Contact Phone (10 digits):</label>
+                <input type="tel" id="volunteerPhone" name="volunteerPhone" placeholder="e.g. 9876543210" required pattern="[6-9][0-9]{9}" maxlength="10" title="Enter a valid 10-digit mobile number">
+            </div>
+
+            <div class="form-group">
+                <label for="pickupTime">Estimated Pickup Time:</label>
+                <input type="datetime-local" id="pickupTime" name="pickupTime" required>
+                <small class="modal-hint">Must be in the future and before the Use Before deadline.</small>
+            </div>
+
+            <div class="modal-actions">
+                <button type="submit" class="button">Confirm Request</button>
+                <button type="button" class="button-secondary" id="closeModalBtn">Cancel</button>
+            </div>
+        </form>
+    </dialog>
+
+    <footer>
+        <div class="container">
+            <h3>FoodSaver</h3>
+            <p>Reduce Food Waste. Feed More Lives.</p>
+            <p class="footer-contact">foodsaver@example.com | +91 98765 43210 | Greater Noida &amp; Noida</p>
+            <p class="copyright">&copy; 2026 FoodSaver. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

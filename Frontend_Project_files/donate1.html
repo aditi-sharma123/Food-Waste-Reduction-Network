@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate Food - FoodSaver</title>
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="FoodSaver Logo">
+                <span>FoodSaver</span>
+            </a>
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="donate.html" class="active">Donate Food</a>
+                <a href="find-food.html">Find Food</a>
+                <a href="volunteer.html">Volunteer</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-banner banner-donate">
+        <h1>Donate Surplus Food</h1>
+        <p>Have extra food? Provide the details below to list your donation for nearby NGOs and volunteers.</p>
+    </div>
+
+    <main class="section">
+        <div class="container">
+            <div class="form-box">
+                <div id="formMessage" class="form-message"></div>
+
+                <form id="donateForm">
+                    <div class="form-group">
+                        <label for="donorName">Donor Name:</label>
+                        <input type="text" id="donorName" name="donorName" placeholder="Enter your full name" required minlength="2" maxlength="25">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="orgName">Organization Name:</label>
+                        <input type="text" id="orgName" name="orgName" placeholder="e.g. Restaurant ABC, Hostel Mess, Individual" maxlength="30">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="foodName">Food Name:</label>
+                        <input type="text" id="foodName" name="foodName" placeholder="e.g. Rice &amp; Dal, Bread, Meal Boxes" required minlength="2" maxlength="40">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="foodCategory">Food Category:</label>
+                        <select id="foodCategory" name="foodCategory">
+                            <option value="cooked">Cooked Food</option>
+                            <option value="packaged">Packaged Food</option>
+                            <option value="bakery">Bakery Items</option>
+                            <option value="fruits-vegetables">Raw Fruits &amp; Vegetables</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="quantity">Quantity:</label>
+                        <input type="text" id="quantity" name="quantity" placeholder="e.g. 30 meal boxes, 20 packets, 15 kg" required maxlength="20">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="prepTime">Preparation Time (Optional):</label>
+                        <input type="text" id="prepTime" name="prepTime" placeholder="e.g. 2:00 PM today">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="useBefore">Use Before (Date &amp; Time):</label>
+                        <input type="datetime-local" id="useBefore" name="useBefore" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pickupAddress">Pickup Address &amp; City:</label>
+                        <textarea id="pickupAddress" name="pickupAddress" rows="3" placeholder="Enter complete pickup address (e.g. Knowledge Park III, Greater Noida)" required maxlength="80"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pincode">Area Pincode (6 digits):</label>
+                        <input type="text" id="pincode" name="pincode" placeholder="e.g. 201310" required pattern="[0-9]{6}" maxlength="6" inputmode="numeric" title="Enter a 6-digit pincode">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactNumber">Contact Phone Number (10 digits):</label>
+                        <input type="tel" id="contactNumber" name="contactNumber" placeholder="e.g. 9876543210" required pattern="[6-9][0-9]{9}" maxlength="10" title="Enter a valid 10-digit mobile number">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="foodPhoto">Food Photo:</label>
+                        <input type="file" id="foodPhoto" name="foodPhoto" accept="image/*">
+                        <div class="photo-preview-box" id="photoPreviewBox">
+                            <img id="photoPreview" alt="Food photo preview">
+                            <button type="button" class="btn-remove-photo" id="btnRemovePhoto">Remove Photo</button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="additionalInfo">Additional Information (Optional):</label>
+                        <textarea id="additionalInfo" name="additionalInfo" rows="3" placeholder="Any special handling instructions, allergens, or notes..."></textarea>
+                    </div>
+
+                    <button type="submit" class="button button-full">Submit Food Donation</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <h3>FoodSaver</h3>
+            <p>Reduce Food Waste. Feed More Lives.</p>
+            <p class="footer-contact">foodsaver@example.com | +91 98765 43210 | Greater Noida &amp; Noida</p>
+            <p class="copyright">&copy; 2026 FoodSaver. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

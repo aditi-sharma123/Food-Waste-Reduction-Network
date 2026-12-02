@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - FoodSaver</title>
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="FoodSaver Logo">
+                <span>FoodSaver</span>
+            </a>
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="donate.html">Donate Food</a>
+                <a href="find-food.html">Find Food</a>
+                <a href="volunteer.html">Volunteer</a>
+                <a href="how-it-works.html">How It Works</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-banner banner-contact">
+        <h1>Contact Us</h1>
+        <p>Have questions or want to partner with us? Reach out directly using the form or contact details below.</p>
+    </div>
+
+    <main class="section">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-info-box">
+                    <h2>Get in Touch</h2>
+                    <p>We are always eager to connect with food donors, NGOs, and student volunteers across Greater Noida and Noida.</p>
+
+                    <div class="contact-info-item">
+                        <h3>Email:</h3>
+                        <p>foodsaver@example.com</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <h3>Phone:</h3>
+                        <p>+91 98765 43210</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <h3>Location:</h3>
+                        <p>Knowledge Park &amp; Pari Chowk, Greater Noida, UP</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <h3>Operating Hours:</h3>
+                        <p>Monday - Sunday: 8:00 AM - 10:00 PM</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <div class="form-box">
+                        <h2>Send a Message</h2>
+                        <div id="formMessage" class="form-message"></div>
+
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="contactName">Name:</label>
+                                <input type="text" id="contactName" name="contactName" placeholder="Enter your full name" required minlength="2">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactEmail">Email:</label>
+                                <input type="email" id="contactEmail" name="contactEmail" placeholder="Enter your email address" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactReason">Reason:</label>
+                                <select id="contactReason" name="contactReason">
+                                    <option value="General Enquiry">General Enquiry</option>
+                                    <option value="Partnership">Partnership</option>
+                                    <option value="Feedback">Feedback</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactSubject">Subject:</label>
+                                <input type="text" id="contactSubject" name="contactSubject" placeholder="e.g. Partnership, Feedback, General Question" required minlength="3">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactMessage">Message:</label>
+                                <textarea id="contactMessage" name="contactMessage" rows="4" placeholder="Write your message here..." required minlength="10"></textarea>
+                            </div>
+
+                            <button type="submit" class="button button-full">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <h3>FoodSaver</h3>
+            <p>Reduce Food Waste. Feed More Lives.</p>
+            <p class="footer-contact">foodsaver@example.com | +91 98765 43210 | Greater Noida &amp; Noida</p>
+            <p class="copyright">&copy; 2026 FoodSaver. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
